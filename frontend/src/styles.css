@@ -1,0 +1,136 @@
+:root { 
+  --brand-blue: #1677ff; 
+  --brand-yellow: #f7c948; 
+  --deep-blue: #1a237e; 
+  --deep-blue-2: #283593; 
+}
+
+/* 基础样式 */
+html, body, #app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; 
+  background: #fff;
+}
+
+body {
+  overflow: hidden; /* 防止整个页面滚动 */
+}
+
+/* 通用工具类 */
+.yellow { 
+  color: var(--brand-yellow); 
+}
+
+/* Element Plus 组件自定义样式 */
+.el-button.el-button--primary { 
+  font-size: 14px;
+  background: var(--deep-blue); 
+  border-color: var(--deep-blue); 
+  border-radius: 4px; 
+}
+
+.el-button.el-button--primary:hover {
+  background: var(--deep-blue-2);
+  border-color: var(--deep-blue-2);
+}
+
+/* 开发中页面样式 */
+.ud-wrap { 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center; 
+  height: calc(100vh - 56px); 
+}
+
+.ud-icon { 
+  font-size: 48px; 
+  color: #bbb; 
+}
+
+.ud-title { 
+  font-size: 20px; 
+  color: #333; 
+  margin-top: 8px; 
+}
+
+.ud-sub { 
+  font-size: 12px; 
+  color: #999; 
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .top-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* 滚动条样式统一 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* 表格样式 */
+.el-table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.el-table th {
+  background-color: #f5f7fa;
+  color: #606266;
+  font-weight: 600;
+}
+
+/* 卡片阴影统一 */
+.el-card {
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+/* 输入框焦点样式 */
+.el-input__inner:focus {
+  border-color: var(--brand-blue);
+}
+
+.el-textarea__inner:focus {
+  border-color: var(--brand-blue);
+}
+
+/* 加载状态 */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* 空状态 */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #909399;
+}
+
+.empty-state .el-icon {
+  font-size: 48px;
+  margin-bottom: 1rem;
+}
